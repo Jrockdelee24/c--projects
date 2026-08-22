@@ -7,7 +7,6 @@ studying Computer Science at the University of North Texas.
 
 ## Skills Used
 - C++
-- Object Oriented Programming
 - CLion IDE
 
 ## About Me
